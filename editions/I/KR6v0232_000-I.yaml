@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0232/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法義兄弟等二百人造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0033.xml
+    old_id: I01n0033
+hash: sha256:c0b11dd78347b6b0faf7acdb42c52d024da7f7129b4c6c941e773a3fc7e1a694

@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0232/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0232/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法義兄弟等二百人造像記
+  identifiers:
+    krp: KR6v0232
+    cbeta: I01n0033
+    cbeta_old_id: I01n0033
+    authorityid: CA0008168
+    json_key: I0033
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0033.xml
+    old_id: I01n0033
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0232_000-I.yaml, hash: 'sha256:c0b11dd78347b6b0faf7acdb42c52d024da7f7129b4c6c941e773a3fc7e1a694'}
+  - {seq: 1, filename: KR6v0232_001-I.yaml, hash: 'sha256:9a44a0c3db4077eb9b301d622f2d322314fd37df455c21d53f8480324d45fcbb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0232_000-I.markers.yaml, hash: 'sha256:b98452a787876f255361a95bcc5931e1bc2e1c9ec2d0a91dd8e971c0d48bfcf1'}
+  - {seq: 1, role: markers, filename: assets/KR6v0232_001-I.markers.yaml, hash: 'sha256:f3c1c6fd1a427bb3a6e2f15c2bf6d19cc0c719fb36c2c89017b0221fa93af615'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0232_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 487
+  label: 法義兄弟等二百人造像記
+  type: juan
+  level: 1
+hash: sha256:28638a71842d6dd4074cd43cefdb58b7caf156b8c3728f2716dff7d9b9af604c
