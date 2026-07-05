@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0232_000.yaml, hash: 'sha256:c0b11dd78347b6b0faf7acdb42c52d024da7f7129b4c6c941e773a3fc7e1a694'}
-  - {seq: 1, filename: KR6v0232_001.yaml, hash: 'sha256:fc80da08ae1eac997a484b2f5ee0e338077224152fe5ce384736982399dd2d08'}
+  - {seq: 1, filename: KR6v0232_001.yaml, hash: 'sha256:9a44a0c3db4077eb9b301d622f2d322314fd37df455c21d53f8480324d45fcbb'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0232_001.markers.yaml, hash: 'sha256:f24d7f6e94523c170d603fb6b4dfa70da19042fed3115e3a5cd0fddbf85b07dc'}
+  - {seq: 0, role: markers, filename: assets/KR6v0232_000.markers.yaml, hash: 'sha256:65fdaed998aec9f68b1163d66692b6c1aaa3cbf2b196b3c30e635c03b8df7c5c'}
+  - {seq: 1, role: markers, filename: assets/KR6v0232_001.markers.yaml, hash: 'sha256:69bc9cbbd4f4f06736f6890b2cf04b8d09bfb5dfed49178d61dbd7fb520d0bdd'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 法義兄弟等二百人造像記
   type: juan
   level: 1
-hash: sha256:977465faa6068a464e8326f992b7466fcfbe276508e3e8ff12600d0d12f21b4b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e61f9431be02bf59b1abbd558d56e60d57f7ceeb94e7737b1a4c1877f2d3367f
