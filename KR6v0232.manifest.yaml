@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0232/v1
 canonical_location: https://kanripo.org/bkk/KR6v0232/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 法義兄弟等二百人造像記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0232_000.yaml, hash: 'sha256:c0b11dd78347b6b0faf7acdb42c52d024da7f7129b4c6c941e773a3fc7e1a694'}
-  - {seq: 1, filename: KR6v0232_001.yaml, hash: 'sha256:9a44a0c3db4077eb9b301d622f2d322314fd37df455c21d53f8480324d45fcbb'}
+  - {seq: 1, filename: KR6v0232_001.yaml, hash: 'sha256:ddf2266911fc1d8eb8b2e857092a48c4c969bdc491aa44f3e2e735312c6d6ad3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0232_000.markers.yaml, hash: 'sha256:65fdaed998aec9f68b1163d66692b6c1aaa3cbf2b196b3c30e635c03b8df7c5c'}
-  - {seq: 1, role: markers, filename: assets/KR6v0232_001.markers.yaml, hash: 'sha256:69bc9cbbd4f4f06736f6890b2cf04b8d09bfb5dfed49178d61dbd7fb520d0bdd'}
+  - {seq: 1, role: markers, filename: assets/KR6v0232_001.markers.yaml, hash: 'sha256:1ba1e0a330e8fda58245f612c05b1ad128b2d18e351a0e495aee01e5648db245'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 法義兄弟等二百人造像記
   type: juan
   level: 1
-hash: sha256:e61f9431be02bf59b1abbd558d56e60d57f7ceeb94e7737b1a4c1877f2d3367f
+hash: sha256:f2b9c17c49922fbcb4816bc9bca830f47441b05e595a78dc028762c2570bdeac
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
